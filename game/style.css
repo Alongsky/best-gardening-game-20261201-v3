@@ -1,0 +1,31 @@
+/* Sunny Patch v3 — page chrome around the canvas. The game itself is the
+   canvas; this file only centres it and styles the help line. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #1d3319;
+  font-family: sans-serif;
+}
+
+main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+canvas {
+  display: block;
+  width: 1280px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 0;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+}
+
+.help {
+  color: #dcedc8;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 10px 4px 0;
+}
